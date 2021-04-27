@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  	<head>
+	    <meta charset="utf-8">
+	    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	    <meta name="description" content="Ronil Cajan is a Web Developer with holistic knowledge in web development.">
+	    <meta name="author" content="Ronil Cajan, PHP Web Developer">
+	    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png"/>
+	    <title>Lokendra Rajput · Portfolio</title>
+
+		<!-- CSS only -->
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+	    <!-- Custom styles for this template -->
+	    <link href="assets/css/mystyle.css" rel="stylesheet"/>
+	    <script src="https://unpkg.com/feather-icons"></script>
+	    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+	</head>
+	<body>
+	    <div class="containerr-fluid">
+	  		<header>
+		    	<nav class="navbar navbar-expand-lg">
+					<div class="container-fluid">
+					   	<a class="navbar-brand" href="#" data-page="home">
+					   		<img class="img-fluid" height="30" width="30" src="images/favicon.png" alt="Lokendra Rajput Logo">
+					   	</a>
+					    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+					      <i data-feather="menu"></i>
+					    </button>
+
+					    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+					      	
+					      	<ul class="navbar-nav">
+						        <li class="nav-item">
+						          	<a class="nav-link" href="#" data-page="about">
+							          	<i style="width: 16px;" data-feather="user"></i> About
+									</a>
+						        </li>
+						        <li class="nav-item ">
+						          <a class="nav-link" href="#" data-page="project">
+						          	<i style="width: 16px;"  class="icon"  data-feather="code"></i> Project</a>
+						        </li>
+						        <li class="nav-item">
+						          <a class="nav-link" href="#" data-page="skills">
+						          	<i style="width: 16px;"  class="icon"  data-feather="tool"></i> Skills</a>
+						        </li>
+						        <li class="nav-item">
+						          <a class="nav-link" href="#" data-page="interest">
+						          	<i style="width: 16px;"  class="icon"  data-feather="heart"></i> Interest</a>
+								</li>
+								<li class="nav-item">
+									<a class="nav-link" href="#" data-page="testimonials">
+										<i style="width: 16px;"  class="icon"  data-feather="message-circle"></i> Testimonials</a>
+								</li>
+					      	</ul>
+					    </div>
+					</div>
+				</nav>
+		  	</header>
+			
+			<section id="home" class="text-center">
+				<div id="particles"></div>
+				<div class="content">
+					<video width="320" height="240" controls>
+  <source src="vedio/vedio1.mp4" type="video/mp4">
+</video>
+					<p class="mb-0">Hi, I'm</p>
+				    <h1 class="cover-heading">Lokendra</h1>
+				    <p class="lead">I Build Things for The Web.</p>
+				    <p class="lead mb-4">
+				      <a href='#' data-page="contacts" class="btn btn-lg btn-connect" >Happy To Work</a>
+				    </p>
+				    <div class="d-flex justify-content-center mb-5">
+			    		<a href="https://github.com/Lokendra-Rajput" target="_blank" class="icons ml-3 mr-3" title="My Github Code"><i class="icon" data-feather="github"></i></a>
+			    		<a href="http://www.linkedin.com/in/Lokendra-Rajput" target="_blank" class="icons ml-3 mr-3" title="My Linkedin Profile"><i class="icon"  data-feather="linkedin"></i></a>
+			    		<a class="icons ml-3 mr-3" href="images/RonilCajan_Resume.pdf" target="_blank" title="Download CV"><i class="icon"  data-feather="file-text"></i></a>
+				    </div>
+				    <a href="#" data-page="about" title="Scroll Down">
+				    	<i class="arrow-down"  data-feather="chevrons-down">
+				    </i></a>
+				</div>
+			</section>
+
+			<section id="about" class="mx-auto row mt-3 " style="overflow-x:hidden;">
+				<h3 class="text-center"><span>About</span> Me</h3>
+				<div class="col-6 about-content" data-aos="zoom-in-right">
+					<img class="img-fluid" heigh="400" width="400" src="images/about.png" alt="Ronil Cajan About Me">
+				</div>
+				<div class="col-6 about-content" data-aos="zoom-in-left">
+					<p>I am <strong style="color: #008D75;">dedicated and passionate</strong> about creating web experiences that improves business and personal lives.</p>
+					<p>I'm focusing on creating web application and website using <strong style="color: #008D75;">PHP, WordPress and Codeigniter Framework.</strong></p>
+				</div>
+			</section>
+
+			<section id="project" class="mx-auto row" style="overflow-x:hidden;">
+				<h3 class="text-center">Some <span>Projects</span></h3><br>
+				<div class="card-group">
+  					<div class="row row-cols-1 row-cols-md-3 g-4">
+  						<div class="col" data-aos="zoom-in">
+						    <div class="card h-100 shadow" >
+						      	<img heigh="400" width="400" src="images/1.png" class="card-img-top img-fluid" alt="Ronil Cajan Loan Application">
+						      	<div class="card-body">
+							        <h5 class="card-title font-weight-bold">Loan Application System</h5>
+							        <p class="card-text">This is a web-based loan application system built with Codeigniter 3 framework.</p>
+							        <div class="d-flex justify-content-start">
+							    		<a class="icons text-danger" href="https://www.youtube.com/watch?v=ihYryjkfa7k&t" target="_blank" title="Youtube Demo"><i class="icon" data-feather="youtube"></i></a>
+							    		<a class="icons ml-2 text-secondary" href="https://github.com/ronilcajan/CLAIMS-Loan-Information-System" target="_blank" title="Source Code"><i class="icon"  data-feather="github"></i></a>
+								    </div>
+						      	</div>
+						      	<div class="card-footer">
+					        		<small class="text-muted">Technology used:</small>
+					        		<img src="images/codeigniter.svg" width="20" class="img-fluid" alt="Codeigniter image">
+					        		<img src="images/bootstrap.png" width="20" class="img-fluid" alt="bootstrap image">
+					        		<img src="images/jquery.png" width="20" class="img-fluid" alt="jquery image">
+					        		<img src="images/sql.png" width="20" class="img-fluid" alt="sql image">
+						      	</div>
+						    </div>
+					  	</div>
+						<div class="col" data-aos="zoom-in">
+						    <div class="card h-100 shadow">
+							    <img src="images/shoutout.png" class="card-img-top img-fluid" alt="Ronil Cajan ShoutOut">
+							    <div class="card-body">
+							        <h5 class="card-title font-weight-bold">ShoutOut</h5>
+							        <p class="card-text">This is a simple social media web app built with codeigniter 3 framework.</p>
+							        <div class="d-flex justify-content-start">
+							    		<a class="icons text-danger" href="https://www.youtube.com/watch?v=kjO7qo3ns28" target="_blank" title="Youtube Demo"><i class="icon" data-feather="youtube"></i></a>
+							    		<a class="icons ml-2 text-secondary" href="https://github.com/ronilcajan/shoutout" target="_blank" title="Source Code"><i class="icon"  data-feather="github"></i></a>
+								    </div>
+							    </div>
+							    <div class="card-footer">
+							        <small class="text-muted">Technology used:</small>
+					        		<img src="images/codeigniter.svg" width="20" class="img-fluid" alt="codeigniter image">
+					        		<img src="images/bootstrap.png" width="20" class="img-fluid" alt="bootstrap image">
+					        		<img src="images/jquery.png" width="20" class="img-fluid" alt="jquery image">
+					        		<img src="images/sql.png" width="20" class="img-fluid" alt="sql image">
+							    </div>
+						    </div>
+						</div>
+						<div class="col" data-aos="zoom-in">
+					    	<div class="card h-100 shadow">
+					      		<img src="images/pos.png" class="card-img-top img-fluid" alt="Ronil Cajan Point of Sale">
+				      			<div class="card-body">
+				        			<h5 class="card-title font-weight-bold">Point of Sale on PHP</h5>
+				        			<p class="card-text">This is a simple web-based POS system using PHP language.</p>
+				        			<div class="d-flex justify-content-start">
+							    		<a class="icons text-danger" href="https://www.youtube.com/watch?v=JNHXUDmNwag" target="_blank" title="Youtube Demo"><i class="icon" data-feather="youtube"></i></a>
+							    		<a class="icons ml-2 text-secondary" href="https://github.com/ronilcajan/PointOfSale" target="_blank" title="Source Code"><i class="icon"  data-feather="github"></i></a>
+								    </div>
+				        		</div> 
+					      		<div class="card-footer">
+					        		<small class="text-muted">Technology used:</small>
+					        		<img src="images/php.png" width="20" class="img-fluid" alt="php image">
+					        		<img src="images/bootstrap.png" width="20" class="img-fluid" alt="bootstrap image">
+					        		<img src="images/jquery.png" width="20" class="img-fluid" alt="jquery image">
+					        		<img src="images/sql.png" width="20" class="img-fluid" alt="sql image">
+					      		</div>
+					      	</div>
+					  	</div>
+					</div>
+				</div>
+				<div class="card-group mt-3">
+					<div class="row row-cols-1 row-cols-md-3 g-4">
+						<div class="col" data-aos="zoom-in">
+						  	<div class="card h-100 shadow" >
+								<img src="images/gtcc.png" class="card-img-top img-fluid" alt="Ronil Cajan Loan Application">
+								<div class="card-body">
+								  	<h5 class="card-title font-weight-bold">The Conference Center at Guilford Technical
+										Community College</h5>
+								  	<p class="card-text">This is a website built with Oxygen Builder in WordPress.</p>
+								  	<div class="d-flex justify-content-start">
+									  	<a class="icons ml-2 text-secondary" href="https://conferencecentergtcc.com/" target="_blank">
+											<i class="icon"  data-feather="globe"></i>
+										</a>
+								  </div>
+								</div>
+								<div class="card-footer">
+								  	<small class="text-muted">Technology used:</small>
+									  <img src="images/o2.jfif" width="20" class="img-fluid" alt="Oxygen Builder">
+									  <img src="images/wordpress.png" width="20" class="img-fluid" alt="WordPress">
+								</div>
+						  </div>
+						</div>
+					  	<div class="col" data-aos="zoom-in">
+						  	<div class="card h-100 shadow">
+							  	<img src="images/coronado.png" class="card-img-top img-fluid" alt="Ronil Cajan ShoutOut">
+							  	<div class="card-body">
+								   <h5 class="card-title font-weight-bold">Coronado Tree Services</h5>
+								   <p class="card-text">This is a website built Elementor Builder in WordPress.</p>
+								   <div class="d-flex justify-content-start">
+									   	<a class="icons ml-2 text-secondary" href="https://coronadotreeservice.com/" target="_blank">
+											<i class="icon"  data-feather="globe"></i>
+										</a>
+								   </div>
+							  	</div>
+							  	<div class="card-footer">
+								  	<small class="text-muted">Technology used:</small>
+								  	<img src="images/elemtor.png" width="20" class="img-fluid" alt="Elementor Builder">
+									<img src="images/wordpress.png" width="20" class="img-fluid" alt="WordPress">
+							  	</div>
+						  	</div>
+					  	</div>
+					  	<div class="col" data-aos="zoom-in">
+						  	<div class="card h-100 shadow">
+								<img src="images/allcounty.png" class="card-img-top img-fluid" alt="Ronil Cajan Point of Sale">
+								<div class="card-body">
+								  	<h5 class="card-title font-weight-bold">All County Pools & Spa Inc.</h5>
+								  	<p class="card-text">This is a website built Elementor Builder in WordPress.</p>
+								  	<div class="d-flex justify-content-start">
+										<a class="icons ml-2 text-secondary" href="https://allcountypoolsandspa.com/" target="_blank">
+											<i class="icon"  data-feather="globe"></i>
+										</a>
+								  	</div>
+							  	</div> 
+								<div class="card-footer">
+								  	<small class="text-muted">Technology used:</small>
+									  <img src="images/elemtor.png" width="20" class="img-fluid" alt="Elementor Builder">
+									  <img src="images/wordpress.png" width="20" class="img-fluid" alt="WordPress">
+								</div>
+							</div>
+						</div>
+				  	</div>
+			  	</div>
+			</section>
+
+			<section id="skills" data-scroll="scully" data-scroll-repeat="true">
+	            <div class="container mt-3">
+	                <h3 class="text-center"><span>Tools</span> Used</h3>
+	                <div class="tools">
+	                	<img src="images/php.png" height="50" width="50" alt="php image"/>
+	                    <img src="images/codeigniter.svg" height="50" width="50" alt="cogeigniter image" />
+	                    <img src="images/js.png" height="50" width="50" alt="javascript image" />
+	                    <img src="images/jquery.png" height="50" width="50" alt="jquery image" />
+	                    <img src="images/wordpress.png" height="50" width="50" alt="wordpress image" />
+	                </div>
+	                <div class="tools">
+	                    <img src="images/html.png" height="50" width="50" alt="html image" />
+	                    <img src="images/css.png" height="50" width="50" alt="css image" />
+	                    <img src="images/bootstrap.png" height="50" width="50" alt="bootstrap image" />
+	                    <img src="images/sql.png" height="50" width="50" alt="sql image" />
+	                    <img src="images/git.png" height="50" width="50" alt="git image" />
+					</div>
+					<div class="tools">
+	                    <img src="images/linux.png" height="50" width="50" alt="html image" />
+	                    <img src="images/o2.jfif" height="50" width="50" alt="css image" />
+	                    <img src="images/elemtor.png" height="50" width="50" alt="bootstrap image" />
+	                    <img src="images/api.png" height="50" width="50" alt="sql image" />
+	                    <img src="images/w-plugins.png" height="50" width="50" alt="git image" />
+	                </div>
+	                <p class="text-center mt-3">These are some tools that I used in my <strong style="color: #008D75;">web development career.</strong></p>
+	            </div>
+       		</section>
+
+       		<section id="interest" class="mx-auto row mt-3" style="overflow-x:hidden;" >
+				<h3 class="text-center">My <span>Interest</span></h3>
+				<div class="col-6 about-content" data-aos="zoom-in-right">
+					<img class="img-fluid" height="400" width="400" src="images/roncajan_interest.jpg" alt="Ronil Cajan Interest">
+				</div>
+				<div class="col-6 about-content" data-aos="zoom-in-left">
+					<p>I'm a fan of <strong style="color: #008D75;">cryptocurrency and blockchain technology.</strong> This technology helps me to buy my first laptop for my studies in year 2018 through airdrop and referrals. This is when I realized technology is the future.</p>
+					<p>I'm looking forward to build/create a product that is inspired by a <strong style="color: #008D75;">technology like blockchain.</strong></p>
+				</div>
+			</section>
+
+			<!-- Section: Testimonials v.3 -->
+			<section id="testimonials" class="mx-auto row"  style="overflow-x:hidden;">
+				<!-- Section heading -->
+				<h3 class="text-center"><span>Testimonials</span></h3>
+				<!--Grid row-->
+				<div class="row">
+					<!--Grid column-->
+					<div class="col-md-4 text-center"  data-aos="zoom-in">
+						<div class="testimonial">
+						<!--Avatar-->
+						<div class="avatar mx-auto">
+							<a href="https://web.facebook.com/Adil.sefiani154" target="_blank">
+							<img src="images/timon.jpg" width="200" class="rounded-circle z-depth-1 img-fluid shadow">
+							</a>
+						</div>
+						<!--Content-->
+						<h4 class="font-weight-bold dark-grey-text mt-4">Timon Dario Silva</h4>
+						<h6 class="font-weight-bold blue-text my-3">Ministre de l'intérieur Maroc</h6>
+						<p class="font-weight-normal dark-grey-text">
+							<i class="fas fa-quote-left pr-2"></i>Using Ronil's web services to create a web application that generate pdf according to selected option and upload excel and inserted 
+							to database makes the work fast and accurate.</p>
+						</div>
+				
+					</div>
+	  				<!--Grid column-->
+					<!--Grid column-->
+					<div class="col-md-4 text-center" data-aos="zoom-in">
+				
+						<div class="testimonial">
+						<!--Avatar-->
+						<div class="avatar mx-auto">
+							<a href="https://www.linkedin.com/in/james-anderson-90a9443/" target="_blank">
+								<img src="images/james.jfif" width="200" class="rounded-circle z-depth-1 img-fluid shadow">
+							</a>
+						</div>
+						<!--Content-->
+						<h4 class="font-weight-bold dark-grey-text mt-4">James Anderson</h4>
+						<h6 class="font-weight-bold blue-text my-3">CEO at Moahco Holding, LLC</h6>
+						<p class="font-weight-normal dark-grey-text">
+							<i class="fas fa-quote-left pr-2"></i>Ronil Cajan helps me develop my web app for my clients.</p>
+						<!--Review-->
+						</div>
+				
+					</div>
+	  				<!--Grid column-->
+					<!--Grid column-->
+					<div class="col-md-4 text-center" data-aos="zoom-in">
+				
+						<div class="testimonial">
+						<!--Avatar-->
+						<div class="avatar mx-auto">
+							<a href="https://web.facebook.com/SlNNED" target="_blank">
+								<img src="images/client.png" width="200" class="rounded-circle z-depth-1 img-fluid shadow">
+							</a>
+						</div>
+						<!--Content-->
+						<h4 class="font-weight-bold dark-grey-text mt-4">Sinned Demonteverde</h4>
+						<h6 class="font-weight-bold blue-text my-3">Client</h6>
+						<p class="font-weight-normal dark-grey-text">
+							<i class="fas fa-quote-left pr-2"></i>I was looking for a Web professional who would create POS. Ronil Cajan delivers exactly what I want. 
+							<!--Review-->
+						</div>
+				
+					</div>
+	  				<!--Grid column-->
+				</div>
+				<!--Grid row-->
+			</section>
+			<!-- Section: Testimonials v.3 -->
+
+			<section id="contacts" class="mx-auto row mt-3">
+				<h3 class="text-center"><span>Contact Me</span></h3>
+				<div class="col-sm-3 text-center">
+					<p><i class="icons mb-1" data-feather="mail"></i> <strong>EMAIL</strong></p>
+					<a class="nav-link" href="mailto:cajanr02@gmail.com?Subject=I%20Need%20Web%20Developer" target="_top">cajanr02@gmail.com</a>
+				</div>
+				<div class="col-sm-3 text-center">
+					<p><i class="icons mb-1" data-feather="facebook"></i> <strong>FACEBOOK</strong></p>
+					<a class="nav-link" href="https://facebook.com/cajanronil" target="_blank"><i style="width: 16px;" data-feather="external-link"></i> facebook.com/cajanronil</a>
+				</div>
+				<div class="col-sm-3 text-center">
+					<p><i class="icons mb-1" data-feather="twitter"></i> <strong>TWITTER</strong></p>
+					<a class="nav-link" href="https://twitter.com/RonCajan" target="_blank"><i style="width: 16px;" data-feather="external-link"></i> @RonCajan</a>
+				</div>
+				<div class="col-sm-3 text-center">
+					<p><i class="icons mb-1" data-feather="linkedin"></i> <strong>LINKEDIN</strong></p>
+					<a class="nav-link" href="https://linkedin.com/in/roncajan" target="_blank"><i style="width: 16px;" data-feather="external-link"></i> linkedin.com/in/roncajan</a>
+				</div>
+				<div class="col text-center mt-5">
+					<p><i class="icons mb-1" data-feather="user-check"></i> <strong>HIRE ME</strong></p>
+					<a class="nav-link" href="https://www.onlinejobs.ph/jobseekers/info/1224878" target="_blank"><i style="width: 16px;" data-feather="external-link"></i> Onlinejobs.ph</a>
+				</div>
+			</section>
+			<button onclick="topFunction()" id="myBtn" title="Go to top" class="btn btn-success"><i class="icon" data-feather="chevrons-up"></i></button>
+			<!-- Footer -->
+		    <footer class="bg-dark text-center text-light">
+		        <div class="container">
+		            <ul class="copyright">
+		                <b class="mt-3">
+		                    <li class="pt-2">&copy; My Portfolio. All rights reserved.</li>
+		                    <li>Ronil Cajan</li>
+		                </b>
+		            </ul>
+		        </div>
+		    </footer>
+		</div>
+		<script src="https://code.jquery.com/jquery-3.5.1.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+		<!-- JavaScript and dependencies -->
+		<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+		<script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
+		
+		<script src="assets/js/particle.js"></script>
+		<script type="text/javascript">
+			particlesJS.load('particles', 'assets/particlesjs-config.json', function() {
+					console.log('callback - particle.js config loaded');
+			});
+		</script>
+		<script>
+	      feather.replace()
+	    </script>
+		<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  		<script>
+		    AOS.init();
+		 </script>
+        <script type="text/javascript">
+        	$("a").click(function(){
+			  var pageId = $(this).attr("data-page");
+			  $("html, body").animate({ scrollTop: $("#"+pageId).offset().top }, 1000);
+			});
+
+			mybutton = document.getElementById("myBtn");
+			// When the user scrolls down 20px from the top of the document, show the button
+			window.onscroll = function() {scrollFunction()};
+
+			function scrollFunction() {
+				if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+					mybutton.style.display = "block";
+				} else {
+					mybutton.style.display = "none";
+				}
+			}
+
+			// When the user clicks on the button, scroll to the top of the document
+			function topFunction() {
+				document.body.scrollTop = 0; // For Safari
+				// document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
+				$("html, body").animate({ scrollTop: $("#navbarNav").offset().top }, 1000);
+			}
+        </script>
+	</body>
+</html>
+
